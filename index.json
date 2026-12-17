@@ -1,6 +1,6 @@
 {
   "format": "asx-resources-index",
-  "version": 1,
+  "version": 2,
   "satellite": {
     "lang": {
       "ar": {
@@ -82,187 +82,228 @@
     "games": {
       "asteroids": {
         "name": "Asteroids",
-        "description": "",
+        "description": "Rotate, thrust, shoot rocks. \u2190 \u2192 \u2191 Space.",
         "version": "1.0.0",
         "sha256": "d3261a1a51b3953126a7a3d93fe334685e71adb31e98cd8bf824d23178d51e58",
         "url": "satellite/games/asteroids.asx",
-        "bytes": 1428
+        "bytes": 1428,
+        "min_satellite": "0.8.109"
       },
       "backgammon": {
         "name": "Backgammon",
-        "description": "",
+        "description": "Lite race home \u2014 roll, move, bear off.",
         "version": "1.0.0",
         "sha256": "1eeebae7168307d51a9a6a18f9c6488423823c3de471632f6b723436bf8e4e6b",
         "url": "satellite/games/backgammon.asx",
-        "bytes": 2124
+        "bytes": 2124,
+        "min_satellite": "0.8.109"
       },
       "breakout": {
         "name": "Breakout",
-        "description": "",
+        "description": "Bounce the ball \u2014 clear bricks. \u2190 \u2192",
         "version": "1.0.0",
         "sha256": "04c25071e22da1072d811d01a69fc1afc5cff6fa083300856d0988d48882a34f",
         "url": "satellite/games/breakout.asx",
-        "bytes": 1192
+        "bytes": 1192,
+        "min_satellite": "0.8.109"
       },
       "bricks": {
         "name": "Bricks",
-        "description": "",
+        "description": "Breakout alias \u2014 same paddle / brick clear.",
         "version": "1.0.0",
         "sha256": "01546c77270f447a73dfa198893901fc265d47f770515e0ac1c16eca847e2823",
         "url": "satellite/games/bricks.asx",
-        "bytes": 1185
+        "bytes": 1185,
+        "min_satellite": "0.8.109"
       },
       "checkers": {
         "name": "Checkers",
-        "description": "",
+        "description": "American checkers \u2014 jump captures, kings.",
         "version": "1.0.0",
         "sha256": "1563db9122d9933336a7bb30698eb76653b932112e7123ad8e6aa29aa32dbdf0",
         "url": "satellite/games/checkers.asx",
-        "bytes": 1425
+        "bytes": 1425,
+        "min_satellite": "0.8.109"
       },
       "chess": {
         "name": "Chess",
-        "description": "",
+        "description": "Local two-player. Click piece, then square.",
         "version": "1.0.0",
         "sha256": "b6366ba6d069566cffee89ed8d27af2bd1dc943cab8b0516e5a3615057ff3800",
         "url": "satellite/games/chess.asx",
-        "bytes": 1308
+        "bytes": 1308,
+        "min_satellite": "0.8.109"
       },
       "connect4": {
         "name": "Connect Four",
-        "description": "",
+        "description": "Drop discs \u2014 get four in a row.",
         "version": "1.0.0",
         "sha256": "bece892c2ba588cf015a3220b791a308ed360088a71ae710ececb6f2b018b975",
         "url": "satellite/games/connect4.asx",
-        "bytes": 1198
+        "bytes": 1198,
+        "min_satellite": "0.8.109"
       },
       "dino": {
         "name": "T-Rex Runner",
-        "description": "",
+        "description": "Chrome dino-style jump. Space / \u2191.",
         "version": "1.0.0",
         "sha256": "7d4c7ff73b56a317f4cd9ce6f8246934951cf396f31deeca9c6f5c44f5e58b19",
         "url": "satellite/games/dino.asx",
-        "bytes": 1113
+        "bytes": 1113,
+        "min_satellite": "0.8.109"
       },
       "flappy": {
         "name": "Flappy",
-        "description": "",
+        "description": "Flap through pipes. Space / \u2191.",
         "version": "1.0.0",
         "sha256": "4be8d6a50e259fe0bb19c4915ffd4e59dd2e20eba065c646f83b2c680f1371d6",
         "url": "satellite/games/flappy.asx",
-        "bytes": 1055
+        "bytes": 1055,
+        "min_satellite": "0.8.109"
       },
       "frogger": {
         "name": "Frogger",
-        "description": "",
+        "description": "Cross road and river. Arrows.",
         "version": "1.0.0",
         "sha256": "bc5ed294fed9d27f773ec8ef4907f643e194988fef0ca5b4369ff254b1d48142",
         "url": "satellite/games/frogger.asx",
-        "bytes": 1190
+        "bytes": 1190,
+        "min_satellite": "0.8.109"
       },
       "g2048": {
         "name": "2048",
-        "description": "",
+        "description": "Slide tiles \u2014 arrow keys. Reach 2048.",
         "version": "1.0.0",
         "sha256": "d7044b0365871b1a6ccf280ce55539b3fe9e7cf9198b0572a044159c6fbbd3e4",
         "url": "satellite/games/g2048.asx",
-        "bytes": 1371
+        "bytes": 1371,
+        "min_satellite": "0.8.109"
       },
       "hearts": {
         "name": "Hearts",
-        "description": "",
+        "description": "Card trick-avoidance lite vs 3 CPU.",
         "version": "1.0.0",
         "sha256": "bf90f6ef9c82024b2475d2881d63fabd3eddcc1fe7d6fbd7e755a356998efbfa",
         "url": "satellite/games/hearts.asx",
-        "bytes": 1791
+        "bytes": 1791,
+        "min_satellite": "0.8.109"
       },
       "invaders": {
         "name": "Space Invaders",
-        "description": "",
+        "description": "Shoot the grid. \u2190 \u2192 Space.",
         "version": "1.0.0",
         "sha256": "4d9558e03d4e98b146400a178a3da05c090ada48b52f9b66e4fbe12eb67394d0",
         "url": "satellite/games/invaders.asx",
-        "bytes": 1254
+        "bytes": 1254,
+        "min_satellite": "0.8.109"
       },
       "lightsout": {
         "name": "Lights Out",
-        "description": "",
+        "description": "Toggle cells \u2014 clear the board.",
         "version": "1.0.0",
         "sha256": "4313d2154c56027c62f312513b5ff2f3669901a472c687761b3f44ca3854ac13",
         "url": "satellite/games/lightsout.asx",
-        "bytes": 1052
+        "bytes": 1052,
+        "min_satellite": "0.8.109"
       },
       "memory": {
         "name": "Memory Match",
-        "description": "",
+        "description": "Find pairs. Low-cost waiting-room game.",
         "version": "1.0.0",
         "sha256": "d47ae094b9bff1aeadfc913c36be93b78504aa5fcac52284f8e76c10c598eb7b",
         "url": "satellite/games/memory.asx",
-        "bytes": 1170
+        "bytes": 1170,
+        "min_satellite": "0.8.109"
       },
       "minesweeper": {
         "name": "Minesweeper",
-        "description": "",
+        "description": "Open cells, flag mines. Left / right click.",
         "version": "1.0.0",
         "sha256": "ac9e904fe0329cb34cfbfda64ea37deaea2cc207be03af7e6f552f856499938b",
         "url": "satellite/games/minesweeper.asx",
-        "bytes": 1320
+        "bytes": 1320,
+        "min_satellite": "0.8.109"
       },
       "pacman": {
         "name": "Pac-Man",
-        "description": "",
+        "description": "Eat dots, dodge the ghost. Arrows.",
         "version": "1.0.0",
         "sha256": "be71d622dd7c2c10a38470d8409e29053ca601126419f0956f8ebf656004d1d1",
         "url": "satellite/games/pacman.asx",
-        "bytes": 1435
+        "bytes": 1435,
+        "min_satellite": "0.8.109"
       },
       "pong": {
         "name": "Pong",
-        "description": "",
+        "description": "W/S vs CPU.",
         "version": "1.0.0",
         "sha256": "17c48d438e963540d2318f2dca95825e1600310d3871cd841078d7876afa1c70",
         "url": "satellite/games/pong.asx",
-        "bytes": 1024
+        "bytes": 1024,
+        "min_satellite": "0.8.109"
       },
       "snake": {
         "name": "Snake",
-        "description": "",
+        "description": "Classic snake \u2014 arrow keys.",
         "version": "1.0.0",
         "sha256": "70f64ecad20382f6d9d7eb0bd0d86b6703ae02c966e35ce0490b28764e3de76d",
         "url": "satellite/games/snake.asx",
-        "bytes": 1185
+        "bytes": 1185,
+        "min_satellite": "0.8.109"
       },
       "solitaire": {
         "name": "Solitaire",
-        "description": "",
+        "description": "Klondike lite \u2014 stock, foundations, tableau.",
         "version": "1.0.0",
         "sha256": "663fb4aeb2f4dbc2ae4d7b2c97c8178b9e36de21cfc975e35b075aea38be474d",
         "url": "satellite/games/solitaire.asx",
-        "bytes": 1881
+        "bytes": 1881,
+        "min_satellite": "0.8.109"
       },
       "sudoku": {
         "name": "Sudoku",
-        "description": "",
+        "description": "Classic 9\u00d79 \u2014 Check validates.",
         "version": "1.0.0",
         "sha256": "45c2b9a3d7cd560f091a4568eac80d0908e7571efed59384c05ae480db590a4f",
         "url": "satellite/games/sudoku.asx",
-        "bytes": 1301
+        "bytes": 1301,
+        "min_satellite": "0.8.109"
       },
       "tetris": {
         "name": "Tetris",
-        "description": "",
+        "description": "Stack pieces. \u2190 \u2192 \u2193 / \u2191 rotate.",
         "version": "1.0.0",
         "sha256": "968492446ef6877837cc66abe02fb1c7c8a8d72a7e4e7d5ad66dfe00a9f3318c",
         "url": "satellite/games/tetris.asx",
-        "bytes": 1398
+        "bytes": 1398,
+        "min_satellite": "0.8.109"
       },
       "tictactoe": {
         "name": "Tic-Tac-Toe",
-        "description": "",
+        "description": "X and O \u2014 click cells.",
         "version": "1.0.0",
         "sha256": "08b43356b77eed350048b00326daed1c5578f04d1b5059fdb9b8675f888c082c",
         "url": "satellite/games/tictactoe.asx",
-        "bytes": 1105
+        "bytes": 1105,
+        "min_satellite": "0.8.109"
+      },
+      "outlaw": {
+        "name": "Outlaw",
+        "description": "Western duel \u2014 ricochet, cover. 4 modes. A/D W/S Space.",
+        "version": "1.0.0",
+        "sha256": "1848fa153ce951362a931dc03db455c7bd2a151c355c84af7a20fba8d9133d71",
+        "url": "satellite/games/outlaw.asx",
+        "bytes": 3162,
+        "min_satellite": "0.8.109"
+      },
+      "pingpong": {
+        "name": "Ping Pong",
+        "description": "Table tennis vs CPU. Mouse or \u2190 \u2192. First to 11.",
+        "version": "1.0.0",
+        "sha256": "204f89cd88db84fdce9d2c2641ede617497081e803396359717bdf1334dd6cb0",
+        "url": "satellite/games/pingpong.asx",
+        "bytes": 1786,
+        "min_satellite": "0.8.109"
       }
     }
   }
