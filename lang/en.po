@@ -1,0 +1,7 @@
+# Alison Scorpion Satellite — language pack (en)
+# Format: gettext subset (msgid = string key)
+msgid ""
+msgstr "Project-Id-Version: asx-satellite-packages\n"
+
+msgid "app_name"
+msgstr "Alison Scorpion Satellite"
